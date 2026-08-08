@@ -1,0 +1,13 @@
+{
+  "heading": "Our Clients",
+  "subheading": "We have been working with some Fortune 500+ clients",
+  "logos": [
+    { "name": "Orbis", "image": "/assets/images/testimonial-icons/icon-1-quadrant.png" },
+    { "name": "Umbra", "image": "/assets/images/testimonial-icons/icon-2-mask.png" },
+    { "name": "Cardex", "image": "/assets/images/testimonial-icons/icon-3-camera.png" },
+    { "name": "Logo Ipsum", "image": "/assets/images/testimonial-icons/icon-4-logoipsum.png" },
+    { "name": "Spiral", "image": "/assets/images/testimonial-icons/icon-5-fingerprint.png" },
+    { "name": "Looply", "image": "/assets/images/testimonial-icons/icon-6-loop.png" },
+    { "name": "Cardex Two", "image": "/assets/images/testimonial-icons/icon-3-camera.png" }
+  ]
+}

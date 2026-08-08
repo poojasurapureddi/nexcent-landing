@@ -1,0 +1,16 @@
+{
+  "quote": "Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit.",
+  "authorName": "Tim Smith",
+  "authorRole": "British Dragon Boat Racing Association",
+  "authorImage": "/assets/images/testimonial-logo.png",
+  "logos": [
+    { "name": "Orbis", "image": "/assets/images/testimonial-icons/icon-1-quadrant.png", "highlight": true },
+    { "name": "Umbra", "image": "/assets/images/testimonial-icons/icon-2-mask.png" },
+    { "name": "Cardex", "image": "/assets/images/testimonial-icons/icon-3-camera.png" },
+    { "name": "Logo Ipsum", "image": "/assets/images/testimonial-icons/icon-4-logoipsum.png" },
+    { "name": "Spiral", "image": "/assets/images/testimonial-icons/icon-5-fingerprint.png" },
+    { "name": "Looply", "image": "/assets/images/testimonial-icons/icon-6-loop.png" }
+  ],
+  "linkLabel": "Meet all customers",
+  "linkHref": "#customers"
+}

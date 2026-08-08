@@ -1,0 +1,36 @@
+{
+  "brand": "Nexcent",
+  "copyright": "Copyright © 2023 Nexcent",
+  "socialLinks": [
+    { "name": "Instagram", "icon": "instagram", "href": "#" },
+    { "name": "Dribbble", "icon": "dribbble", "href": "#" },
+    { "name": "Twitter", "icon": "twitter", "href": "#" },
+    { "name": "YouTube", "icon": "youtube", "href": "#" }
+  ],
+  "linkGroups": [
+    {
+      "title": "Company",
+      "links": [
+        { "label": "About us", "href": "#" },
+        { "label": "Blog", "href": "#" },
+        { "label": "Contact us", "href": "#" },
+        { "label": "Pricing", "href": "#" },
+        { "label": "Testimonials", "href": "#" }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        { "label": "Help center", "href": "#" },
+        { "label": "Terms of service", "href": "#" },
+        { "label": "Legal", "href": "#" },
+        { "label": "Privacy policy", "href": "#" },
+        { "label": "Status", "href": "#" }
+      ]
+    }
+  ],
+  "newsletter": {
+    "title": "Stay up to date",
+    "placeholder": "Your email address"
+  }
+}

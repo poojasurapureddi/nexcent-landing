@@ -1,0 +1,15 @@
+{
+  "brand": "Nexcent",
+  "links": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Service", "href": "#service" },
+    { "label": "Feature", "href": "#feature" },
+    { "label": "Product", "href": "#product" },
+    { "label": "Testimonial", "href": "#testimonial" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "loginLabel": "Login",
+  "loginHref": "#login",
+  "signupLabel": "Sign up",
+  "signupHref": "#signup"
+}

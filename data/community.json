@@ -1,0 +1,21 @@
+{
+  "heading": "Manage your entire community in a single system",
+  "subheading": "Who is Nextcent suitable for?",
+  "cards": [
+    {
+      "image": "/icons/membership.svg",
+      "title": "Membership Organisations",
+      "description": "Our membership management software provides full automation of membership renewals and payments"
+    },
+    {
+      "image": "/icons/national.svg",
+      "title": "National Associations",
+      "description": "Our membership management software provides full automation of membership renewals and payments"
+    },
+    {
+      "image": "/icons/clubs.svg",
+      "title": "Clubs And Groups",
+      "description": "Our membership management software provides full automation of membership renewals and payments"
+    }
+  ]
+}
